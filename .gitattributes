@@ -5,3 +5,5 @@
 *.conf text eol=lf
 *.log text eol=lf
 *.csv text eol=lf
+scripts/* text eol=lf
+* text=auto eol=lf

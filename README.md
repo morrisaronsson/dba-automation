@@ -22,12 +22,16 @@ Sedan gick jag in på 4.
 
 4.1
 cat logs/database.log
+
 4.2
 grep "ERROR" logs/database.log
+
 4.3
 Se scripts
+
 4.4 
 Testat scriptet och det funkar utan problem. 
+
 4.5 
 Kör skript = bash scripts/L1-script.sh 
 Detta skript läser database.log ur logs directory. Den skapar sedan en raport i reports och döper den till L1-errors.txt
